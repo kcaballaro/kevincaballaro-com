@@ -1,0 +1,7 @@
+[build]
+  publish = "site"
+
+[[headers]]
+  for = "/kevin.vcf"
+  [headers.values]
+    Content-Type = "text/vcard; charset=utf-8"
